@@ -39,8 +39,7 @@ export default function App() {
   return (
     <div className="page">
       <header className="header">
-        <h1>Chonky Noah</h1>
-        <p>pick a number</p>
+        <p>tap a number to view a photo</p>
       </header>
 
       <div className="grid">
